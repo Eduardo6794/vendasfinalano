@@ -238,7 +238,7 @@ iframe {
     
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(auto-fit, 200px);
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     column-gap: 15px;
     gap: 10px;
 
