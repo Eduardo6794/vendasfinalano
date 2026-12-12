@@ -1,0 +1,263 @@
+:root {
+
+    --cor-fundo: #d4948c;
+    --cor-secoes: #fbdbd3;
+    --cor-borda: #987464;
+    --cor-sombra: #583428;
+    --cor-btn: #583428;
+
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-width: 100%;
+    min-height: 100dvh;
+}
+
+.dglobal {
+    width: 100%;
+    min-height: 100dvh;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 8px;
+    background-color: var(--cor-fundo);
+    flex-wrap: nowrap;
+}
+
+.dsecao {
+    background-color: var(--cor-secoes);
+    height: auto;
+    width: 100%;
+    border-radius: 5px;
+    border: 2px solid var(--cor-borda);
+    box-shadow: 2px 1px 7px var(--cor-sombra);
+    padding: 10px;
+}
+
+.dcabecalho {
+    height: auto;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.imglogo {
+    width: clamp(90px, 28vw, 130px);
+    border-radius: 50%;
+    height: auto;
+}
+
+.dhorario {
+    width: 100%;
+    height: auto;
+}
+
+.text-horario {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.imgprod {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 3px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+}
+
+.dprodalta {
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.listaprodalta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    row-gap: 20px;
+}
+
+.prodalta {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    gap: 5px;
+}
+
+.subareaprodalt{
+    display: flex; 
+    flex-wrap: nowrap;
+    gap: 8px;
+    width: 100%;
+}
+
+.subtextprodalt {
+    width: 40%;
+    min-width: 80px;
+}
+
+.subbtnprodalt {
+    width: 60%;
+    min-width: 120px;
+    display: flex; 
+    flex-direction: row; 
+    align-items: flex-end;
+}
+
+
+
+.btn-encomenda {
+    width: 100%;
+    min-height: 44px;
+    color: white;
+    text-decoration: none;
+    background-color: var(--cor-btn);
+    border: 2px solid var(--cor-borda);
+    border-radius: 6px;
+    padding: 6px;
+    box-shadow: 1px 1px 6px black;
+    transition: transform 2s ease-out;
+    text-align: center;
+}
+
+.btn-encomenda:hover {
+    transform: scale(1.1);
+    box-shadow: 0.5px 1px 6px black;
+}
+
+.dvitrine {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+}
+
+.vitrine {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+
+}
+
+.imgprod1 {
+    display: block;
+    height: auto;
+    width: 100%;
+    border-radius: 3px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    object-position: center;
+}
+
+.btn-amostra {
+
+    width: 60%;
+    min-height: 44px;
+    border: 2px solid var(--cor-borda);
+    border-radius: 8px;
+    background-color: var(--cor-btn);
+    color: white;
+    padding: 6px;
+    box-shadow: 1px 2px 6px black;
+
+}
+
+.rodape {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.linksbtn {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.btnlink {
+    text-decoration: none;
+    text-align: center;
+    color:var(--cor-btn);
+    height: 38px;
+    width: 160px;
+    border: 2px solid var(--cor-btn);
+    border-radius: 6px;
+    padding: 6px;
+
+}
+
+iframe {
+    display: block;
+    width: 100%;
+    min-width: 200px;
+    min-height: 200px;
+    height: auto;
+    border: 0;
+    border-radius: 3px;
+}
+
+.ifrlocal {
+    width: 100%;
+    margin-bottom: 5px;
+}
+
+.catalogo {
+    
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 200px);
+    column-gap: 15px;
+    gap: 10px;
+
+}
+
+.prodcatlg {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+
+}
+
+.areatextcatlg {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
