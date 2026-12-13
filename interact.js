@@ -1,4 +1,4 @@
-function enviarmensag(nome_produto) {
+/* function enviarmensag(nome_produto) {
     
     const numero = ; // Adicionar número
     const mensagem = `Olá, gostaria de encomendar o {nome_produto}`;
@@ -33,15 +33,17 @@ botoes.forEach((botao) => {
 
     })
 
-});
+});*/
 
-const btn_catalogo = document.querySelector(".btn-amostra")
+const btn_catalogo = document.querySelector(".btn-amostra");
 
 btn_catalogo.addEventListener('click', (event) => {
 
+    event.preventDefault();
+
     // Adicionar URL catalogo
-    window.open('', "_blank", "noopener,noreferrer")
+    window.location.href = "catalogo.html"
 
 
-})
+});
 

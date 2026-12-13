@@ -138,13 +138,21 @@ body {
     border-radius: 6px;
     padding: 6px;
     box-shadow: 1px 1px 6px black;
-    transition: transform 2s ease-out;
     text-align: center;
+    transition: transform 1s ease-out, box-shadow 1s ease-out;
 }
 
-.btn-encomenda:hover {
-    transform: scale(1.1);
+@media (hover: hover) {
+  .btn-encomenda:hover {
+    transform: scale(1.04);
     box-shadow: 0.5px 1px 6px black;
+  }
+}
+
+.btn-encomenda:active {
+    transform: scale(0.96) translateY(2px);
+    transition-duration: 0.2s;
+
 }
 
 .dvitrine {
@@ -219,6 +227,12 @@ body {
 
 }
 
+.btnlink:hover {
+
+    box-shadow: 2px 1px 8px var(--cor-borda);
+
+}
+
 iframe {
     display: block;
     width: 100%;
@@ -239,8 +253,9 @@ iframe {
     width: 100%;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    column-gap: 15px;
     gap: 10px;
+    row-gap: 15px;
+    align-items: center;
 
 }
 
@@ -260,4 +275,8 @@ iframe {
     flex-direction: row;
     justify-content: space-between;
     flex-wrap: wrap;
+}
+
+.areatextcatlg > a {
+    margin-top: 10px;
 }
