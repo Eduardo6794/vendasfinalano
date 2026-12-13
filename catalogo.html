@@ -59,5 +59,17 @@
     </div>
     
 </body>
-<script type="module" src="interact.js"></script>
+<script>
+    const btn_catalogo = document.querySelector(".btn-amostra");
+
+    btn_catalogo.addEventListener('click', (event) => {
+
+        event.preventDefault();
+
+        // Adicionar URL home
+        window.location.href = "index.html"
+
+
+    });
+</script>
 </html>
